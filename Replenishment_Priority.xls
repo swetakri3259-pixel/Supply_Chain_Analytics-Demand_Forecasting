@@ -1,0 +1,4 @@
+Priority,Total_Items,Avg_Daily_Demand,Avg_Safety_Stock,Avg_Reorder_Point,Avg_EOQ
+High,110,67.67,81.33,555.51,693.05
+Low,234,37.57,48.75,312.2,513.11
+Medium,156,63.4,76.76,521.09,667.88
